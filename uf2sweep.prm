@@ -1,0 +1,23 @@
+#!/bin/csh
+
+set filein=$1
+setenv BATCH_MODE ""
+setenv INPUT_FORMAT "SW.EEP_FILES UF_FORMAT HR.D_FORMAT"
+setenv DORADE_DIR ./ 
+#setenv DORADE_DIR /stu/lwcheng/xangsane/sweep/ 
+setenv SOURCE_DEV  ./$filein 
+#setenv RADAR_NAME "WSR-88D"
+setenv OUTPUT_FLAGS "SWEEP_FILES DO.RADE_DATA UF._DATA GE.CHO_DATA \
+       NO._UFEOFS NS.SL_MRD_DATA"
+#setenv DERIVED_FIELDS "VE < VG"
+#setenv FORE_ANGLE_LIMITS "0. < 50."
+#setenv AFT_ANGLE_LIMITS "-50. < -0."
+#setenv GECHO_REFL DZ
+#setenv GECHO_VEL VG
+#setenv MRD_VE_FIELD VU
+#setenv MRD_MAX_RANGE 38.6
+#setenv SELECT_RADARS "TF TA"
+#setenv TIME_LIMITS "05/14/98:19:00:00 < 05/14/98:20:00:00"
+#usr/local/bin/xltrs
+nice +11 /home/lwcheng/software/bin/xltrsii
+#nice +11 /usr/local/bin/xltrs3 

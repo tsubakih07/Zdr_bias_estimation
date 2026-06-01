@@ -1,0 +1,18 @@
+#!/bin/csh
+
+setenv BATCH_MODE ""
+setenv SOURCE_DEV ./
+setenv INPUT_FORMAT "SWEEP_FILES"
+setenv DORADE_DIR ./
+setenv OUTPUT_FLAGS "UF_DATA"
+#
+#setenv SELECT_RADARS "DWSR-92C"
+setenv SELECT_RADARS "NEXRAD"
+#setenv SELECT_RADARS "Radar"
+#setenv SELECT_RADARS "CKS"
+#
+setenv OPTIONS "DESC_SEARCH"
+setenv COMPRESSION_SCHEME "HRD_COMPRESSION"
+#xltrsii
+#nice +11 /home/lwcheng/software/bin/xltrsii0
+nice +11 /usr/bin/xltrs3
